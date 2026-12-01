@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-11-29"
+  <img src="assets/apod.jpg?v=2026-12-01"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Black poplar (Populus nigra) glows as light of the setting sun floods the Daya Chiker polje (depression in limestone strata). Sheep are following their shepherd home. Bab Boudir, Taza Province, Fez-Meknes, Morocco<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Königssee, Germany<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->My dogs and my plants have already approved this one.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Merged into main without conflicts. A small miracle.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Diego Delso<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-11-29<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-01<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
@@ -63,7 +63,7 @@ width="25px">
 </p>
 <p>
 ✔ You're looking at NASA's Astronomy Picture of the Day 🌌 — 
-<!-- APOD-DATE-START -->2026-11-29<!-- APOD-DATE-END -->
+<!-- APOD-DATE-START -->2026-12-01<!-- APOD-DATE-END -->
 </p>
 
 
