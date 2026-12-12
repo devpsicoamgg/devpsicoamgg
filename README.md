@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-11"
+  <img src="assets/apod.jpg?v=2026-12-12"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->JR East 701 series N12 electric multiple unit between Naijōshi and Kawabe on the Ōu Main Line, Japan<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->The Lockheed L-1011 TriStar Stargazer aircraft of Orbital ATK flying over the Atlantic Ocean offshore from Daytona Beach, Florida. The aircraft carries a Pegasus XL rocket with eight satellites of the Cyclone Global Navigation Satellite…<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->Merged into main without conflicts. A small miracle.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Mind reader turned code reader, now picture reader.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->MaedaAkihiko<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->NASA/Lori Losey<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-11<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-12<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
@@ -63,7 +63,7 @@ width="25px">
 </p>
 <p>
 ✔ You're looking at NASA's Astronomy Picture of the Day 🌌 — 
-<!-- APOD-DATE-START -->2026-12-11<!-- APOD-DATE-END -->
+<!-- APOD-DATE-START -->2026-12-12<!-- APOD-DATE-END -->
 </p>
 
 
