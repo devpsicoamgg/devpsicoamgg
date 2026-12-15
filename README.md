@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-14"
+  <img src="assets/apod.jpg?v=2026-12-15"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres (2,044&amp;nbsp;ft) precipice overlooking the town of Werfen in the Salzach valley. The fortress is a "sister" of…<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Polar scientific diver in an ice well at a French scientific base in Antarctica.<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->Today's therapy session: stare at this and breathe.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Deployed to production on a Friday and it still looks great.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Diego Delso<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Erwan AMICE<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-14<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-15<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
@@ -63,7 +63,7 @@ width="25px">
 </p>
 <p>
 ✔ You're looking at NASA's Astronomy Picture of the Day 🌌 — 
-<!-- APOD-DATE-START -->2026-12-14<!-- APOD-DATE-END -->
+<!-- APOD-DATE-START -->2026-12-15<!-- APOD-DATE-END -->
 </p>
 
 
