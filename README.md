@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-16"
+  <img src="assets/apod.jpg?v=2026-12-17"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Paro Taktsang monastery in the upper Paro valley of Bhutan. Also known as the Taktsang Palphug Monastery and the Tiger's Nest, it is located in the cliffside of a mountain, around a cave where Guru Padmasambhava meditated and practiced…<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->No psychoanalysis here, but this picture says a lot about all of us.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Compiled with zero warnings. Unlike my last commit.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Charles J. Sharp<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Original: Nina R from Africa Derivative work: UnpetitproleX<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-16<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-17<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
@@ -63,7 +63,7 @@ width="25px">
 </p>
 <p>
 ✔ You're looking at NASA's Astronomy Picture of the Day 🌌 — 
-<!-- APOD-DATE-START -->2026-12-16<!-- APOD-DATE-END -->
+<!-- APOD-DATE-START -->2026-12-17<!-- APOD-DATE-END -->
 </p>
 
 
