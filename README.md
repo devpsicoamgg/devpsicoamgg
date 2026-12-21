@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-20"
+  <img src="assets/apod.jpg?v=2026-12-21"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->Freud would see something deeper. I just see good pixels.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Merged into main without conflicts. A small miracle.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Dietmar Rabich<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->JackyM59<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-20<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-21<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
@@ -63,7 +63,7 @@ width="25px">
 </p>
 <p>
 ✔ You're looking at NASA's Astronomy Picture of the Day 🌌 — 
-<!-- APOD-DATE-START -->2026-12-20<!-- APOD-DATE-END -->
+<!-- APOD-DATE-START -->2026-12-21<!-- APOD-DATE-END -->
 </p>
 
 
