@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-21"
+  <img src="assets/apod.jpg?v=2026-12-22"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->Merged into main without conflicts. A small miracle.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Mind reader turned code reader, now picture reader.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->JackyM59<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Selbymay<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-21<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-22<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
