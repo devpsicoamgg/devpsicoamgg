@@ -1,6 +1,6 @@
 <body>
 <div class="container">
-<h1 align="center">Hi there! <img src="https://media2.giphy.com/media/66rL8PmB42HOn3tgZe/200w.webp" title="hand" alt="h" width="45px" />
+<h1 align="center"> Hi there! <img src="https://media2.giphy.com/media/66rL8PmB42HOn3tgZe/200w.webp" title="hand" alt="h" width="45px" />
  </h1>
 	  <p>
     💭 <b>Quote of the day:</b><br>
