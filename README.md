@@ -61,10 +61,7 @@ width="25px">
 <p>
 ✔ Thanks for visiting my profile, and I promise not to psychoanalyze your code! 😅😅😅
 </p>
-<p>
-✔ You're looking at NASA's Astronomy Picture of the Day 🌌 — 
-<!-- APOD-DATE-START -->2026-12-21<!-- APOD-DATE-END -->
-</p>
+
 
 
 
