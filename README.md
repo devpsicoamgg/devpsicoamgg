@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-22"
+  <img src="assets/apod.jpg?v=2026-12-23"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->Mind reader turned code reader, now picture reader.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Zero bugs found. I checked twice, then I checked my ego.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Selbymay<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Agnes Monkelbaan<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-22<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-23<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
