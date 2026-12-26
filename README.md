@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-25"
+  <img src="assets/apod.jpg?v=2026-12-26"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Baby wild alpine ibex at Creux du Van with snow<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->Deployed to production on a Friday and it still looks great.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->No psychoanalysis here, but this picture says a lot about all of us.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Nheyob<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Giles Laurent<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-25<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-26<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
