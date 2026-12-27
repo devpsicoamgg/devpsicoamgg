@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-26"
+  <img src="assets/apod.jpg?v=2026-12-27"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Baby wild alpine ibex at Creux du Van with snow<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->A Meat Stall with the Holy Family Giving Alms (The Butcher’s Stall) by Pieter Aertsen (1551). The background depicts the Holy Family distributing alms on their journey to Egypt to escape from Herod's harassment. Various foods in the…<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->No psychoanalysis here, but this picture says a lot about all of us.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Compiled with zero warnings. Unlike my last commit.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Giles Laurent<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Pieter Aertsen<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-26<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2026-12-27<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
