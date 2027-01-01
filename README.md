@@ -12,7 +12,7 @@
 
 
 <div align="left">
-  <img src="assets/apod.jpg?v=2026-12-31"
+  <img src="assets/apod.jpg?v=2027-01-01"
        alt="Picture of the Day"
        width="200"
        align="left" />
@@ -21,14 +21,14 @@
 
   <p>
     🧠 <b>The serious part:</b>
-    <!-- APOD-DESC-START -->Photo of a snowflake. The imaging uses microscope and focus stacking.<!-- APOD-DESC-END -->
+    <!-- APOD-DESC-START -->Surf and foam in a stormy sea at Porto Covo, Portugal<!-- APOD-DESC-END -->
     <br>
     😅 <b>The not-so-serious part:</b>
-    <!-- APOD-JOKE-START -->Merged into main without conflicts. A small miracle.<!-- APOD-JOKE-END -->
+    <!-- APOD-JOKE-START -->Compiled with zero warnings. Unlike my last commit.<!-- APOD-JOKE-END -->
     <br>
-    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Janek Lass<!-- APOD-CREDIT-END --></sub>
+    📷 <sub>Credit: <!-- APOD-CREDIT-START -->Alvesgaspar<!-- APOD-CREDIT-END --></sub>
     <br>
-    📅 <!-- APOD-DATE-START -->2026-12-31<!-- APOD-DATE-END -->
+    📅 <!-- APOD-DATE-START -->2027-01-01<!-- APOD-DATE-END -->
   </p>
 </div>
 <br clear="left">
